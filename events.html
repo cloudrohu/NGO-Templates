@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ========== Page Title ========== -->
+    <title>Lions Special Olympics Events</title>
+    <!-- ========== Favicon ========== -->
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <!-- ========== Google Fonts ========== -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- ========== Tailwind CDN ========== -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- ========== Font Awesome 6 ========== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- ========== Custom CSS ========== -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- ========== Global JS File ========== -->
+    <script defer src="assets/js/events.js"></script>
+
+    <!-- LIGHTBOX JS -->
+    <script src="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/js/lightbox.min.js"></script>
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+     <!-- ========== Flowbite Cdn CSS ========== -->
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@latest/dist/flowbite.min.css" rel="stylesheet" />
+    <!-- ========== Flowbite Cdn JS ========== -->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@latest/dist/flowbite.min.js"></script>
+    <!-- ========== JS SLIDE BUNDLE ========== -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Lightbox -->
+    <link href="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/css/lightbox.min.css" rel="stylesheet" />
+    <!-- Scroll Reveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- Font Awesome CDN -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- Boostrap 5 CSS & JS-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <!-- ========== SEO Basic Tags ========== -->
+    <meta name="description" content="Lions Special Olympics NGO - Empowering athletes with special abilities through sports and events.">
+    <meta name="keywords" content="NGO, Lions Club, Special Olympics, Charity, Sports, Disability Support">
+</head>
+<body>
+
+<!-- HEADER START HERE -->
+<head-desk-mob>
+    <div id="overlay"></div>
+
+    <header id="navbar" class="fixed top-0 w-full bg-white/80 backdrop-blur-lg shadow-md border-b border-red-500/30 z-50">
+
+        <div class="max-w-7xl mx-auto px-5 py-3 flex items-center justify-between">
+
+            <!-- LOGO (Bigger) -->
+             <a href="/">
+                <div class="flex items-center gap-3">
+                    <img src="assets/images/logo/1.jpg"
+                        class="w-16 h-16 rounded-full border-2 border-red-600 shadow-sm">
+                    <h1 class="hidden md:block text-2xl font-bold text-red-700 tracking-wide">
+                        Lions Special Olympics
+                    </h1>
+                    
+                </div>
+            </a>
+
+        <!-- Desktop Menu -->
+    <nav class="hidden lg:flex items-center gap-10 font-medium">
+
+        <a class="nav-desktop" href="index.html">Home</a>
+        <a class="nav-desktop" href="about.html">About</a>
+        <a class="nav-desktop" href="programs.html">Programs</a>
+        <a class="nav-desktop" href="events.html">Events</a>
+        <a class="nav-desktop" href="volunteer.html">Volunteer</a>
+        <a class="nav-desktop" href="gallery.html">Gallery</a>
+        <a class="nav-desktop" href="contact.html">Contact</a>
+
+        <a href="donate.html"
+        class="donate-btn">
+            Donate
+        </a>
+    </nav>
+
+
+            <!-- Mobile Button -->
+            <button id="menuBtn" class="lg:hidden text-3xl text-red-600">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- RIGHT-SLIDE MOBILE MENU -->
+        <div id="mobileMenu"
+            class="fixed top-0 right-0 bg-white text-white !bg-opacity-100 w-80 h-full shadow-xl border-l border-gray-300 z-50 p-6">
+
+            <!-- LOGO + Close Button -->
+            <div class="flex justify-between items-center mb-6 pb-4 border-b border-gray-300">
+                <div class="flex items-center gap-3">
+                    <img src="assets/images/logo/1.jpg"
+                        class="w-12 h-12 rounded-full border-2 border-red-600 shadow">
+                    <h1 class="text-xl font-bold text-red-700">Lions Special Olympics</h1>
+                </div>
+
+                <button id="closeBtn" class="text-3xl text-red-600 hover:rotate-90 transition">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- MENU TITLE -->
+            <h2 class="text-2xl font-bold text-red-700 mb-4">Menu</h2>
+
+            <!-- MENU LINKS (with icons + bottom line) -->
+            <div class="flex flex-col mt-2">
+
+                <a href="index.html"
+                class="flex items-center gap-3 text-lg font-medium text-white py-3 border-b border-gray-300 hover:text-red-600">
+                    <i class="fa-solid fa-house text-red-600"></i> Home
+                </a>
+
+                <a href="about.html"
+                class="flex items-center gap-3 text-lg font-medium text-white0 py-3 border-b border-gray-300 hover:text-red-600">
+                    <i class="fa-solid fa-circle-info text-red-600"></i> About
+                </a>
+
+                <a href="programs.html"
+                class="flex items-center gap-3 text-lg font-medium text-white py-3 border-b border-gray-300 hover:text-red-600">
+                    <i class="fa-solid fa-heart text-red-600"></i> Programs
+                </a>
+
+                <a href="events.html"
+                class="flex items-center gap-3 text-lg font-medium text-white py-3 border-b border-gray-300 hover:text-red-600">
+                    <i class="fa-solid fa-calendar-days text-red-600"></i> Events
+                </a>
+
+                <a href="volunteer.html"
+                class="flex items-center gap-3 text-lg font-medium text-white py-3 border-b border-gray-300 hover:text-red-600">
+                    <i class="fa-solid fa-people-group text-red-600"></i> Volunteer
+                </a>
+
+                <a href="gallery.html"
+                class="flex items-center gap-3 text-lg font-medium text-white py-3 border-b border-gray-300 hover:text-red-600">
+                    <i class="fa-solid fa-image text-red-600"></i> Gallery
+                </a>
+
+                <a href="contact.html"
+                class="flex items-center gap-3 text-lg font-medium text-whiteay-800 py-3 border-b border-gray-300 hover:text-red-600">
+                    <i class="fa-solid fa-phone text-red-600"></i> Contact
+                </a>
+
+                <!-- DONATE BUTTON -->
+                <a href="donate.html"
+                    class="mt-6 text-center bg-red-600 text-white text-lg font-semibold px-5 py-3 rounded-full shadow hover:bg-red-700">
+                    Donate
+                </a>
+
+            </div>
+
+        </div>
+
+
+
+    </header>
+</head-desk-mob>
+<!-- HEADER END HERE -->
+
+
+
+
+
+<!-- EVENTS HERO START -->
+<section class="relative bg-cover bg-center bg-no-repeat" 
+style="background-image:url('https://images.unsplash.com/photo-1600483279411-e3a2b2f4b4d9?auto=format&fit=crop&w=1200&q=60');">
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <div class="relative max-w-7xl mx-auto px-6 py-28 text-center text-white">
+    <h1 class="text-4xl md:text-5xl font-extrabold">
+      Events & Competitions
+    </h1>
+    <p class="mt-4 text-lg md:text-xl max-w-2xl mx-auto text-gray-200">
+      Join our upcoming sports, training programs and competitions.
+      Together we empower athletes.
+    </p>
+
+    <div class="mt-8">
+      <a href="#upcoming" 
+         class="px-8 py-3 bg-red-600 hover:bg-red-700 rounded-lg text-lg font-semibold">
+        See Upcoming Events
+      </a>
+    </div>
+  </div>
+</section>
+<!-- EVENTS HERO END -->
+
+
+<!-- EVENTS CARD START-->
+<section class="py-16 bg-gray-100">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-10">
+      Upcoming Events
+    </h2>
+
+    <div class="relative overflow-hidden">
+
+      <div id="eventAuto" class="flex gap-8 transition-all duration-500 md:grid md:grid-cols-4">
+
+        <!-- CARD -->
+        <div class="min-w-[80%] md:min-w-0 bg-white rounded-2xl shadow-xl border hover:shadow-2xl transition hover:-translate-y-1 overflow-hidden">
+            
+          <!-- label -->
+          <div class="bg-gradient-to-r from-red-600 to-red-800 text-white px-4 py-1 text-xs font-bold">
+            UPCOMING EVENT
+          </div>
+
+          <div class="p-6">
+
+            <!-- date -->
+            <span class="inline-block bg-gray-100 text-gray-700 text-xs font-bold px-3 py-1 rounded-lg border mb-4">
+              12 MARCH 2025 | 10:00 AM
+            </span>
+
+            <!-- title -->
+            <h3 class="text-xl font-bold text-gray-900 leading-snug">Sports Training Camp</h3>
+
+            <!-- category -->
+            <p class="text-xs font-semibold text-blue-600 mt-1">Category: Sports</p>
+            <p class="text-xs font-semibold text-green-600">Type: Physical</p>
+            <p class="text-xs font-semibold text-purple-600 mb-2">Contact: John</p>
+
+            <!-- location -->
+            <div class="text-gray-700 mt-2 text-sm"><strong>Location:</strong> Mumbai</div>
+
+            <!-- description -->
+            <p class="text-gray-600 mt-4 text-sm leading-relaxed">
+              A premium training session to grow physical & mental abilities.
+            </p>
+
+            <!-- extra stats -->
+            <div class="mt-5 grid grid-cols-2 gap-2 text-sm text-gray-800">
+              <div class="bg-gray-50 p-2 rounded-lg border">Capacity: 150</div>
+              <div class="bg-gray-50 p-2 rounded-lg border">Reg: Yes</div>
+            </div>
+
+            <button class="mt-6 w-full bg-red-600 hover:bg-red-700 text-white py-2.5 rounded-lg font-semibold text-sm">
+              Register Now
+            </button>
+
+          </div>
+        </div>
+
+          <!-- CARD -->
+        <div class="min-w-[80%] md:min-w-0 bg-white rounded-2xl shadow-xl border hover:shadow-2xl transition hover:-translate-y-1 overflow-hidden">
+            
+          <!-- label -->
+          <div class="bg-gradient-to-r from-red-600 to-red-800 text-white px-4 py-1 text-xs font-bold">
+            UPCOMING EVENT
+          </div>
+
+          <div class="p-6">
+
+            <!-- date -->
+            <span class="inline-block bg-gray-100 text-gray-700 text-xs font-bold px-3 py-1 rounded-lg border mb-4">
+              12 MARCH 2025 | 10:00 AM
+            </span>
+
+            <!-- title -->
+            <h3 class="text-xl font-bold text-gray-900 leading-snug">Sports Training Camp</h3>
+
+            <!-- category -->
+            <p class="text-xs font-semibold text-blue-600 mt-1">Category: Sports</p>
+            <p class="text-xs font-semibold text-green-600">Type: Physical</p>
+            <p class="text-xs font-semibold text-purple-600 mb-2">Contact: John</p>
+
+            <!-- location -->
+            <div class="text-gray-700 mt-2 text-sm"><strong>Location:</strong> Mumbai</div>
+
+            <!-- description -->
+            <p class="text-gray-600 mt-4 text-sm leading-relaxed">
+              A premium training session to grow physical & mental abilities.
+            </p>
+
+            <!-- extra stats -->
+            <div class="mt-5 grid grid-cols-2 gap-2 text-sm text-gray-800">
+              <div class="bg-gray-50 p-2 rounded-lg border">Capacity: 150</div>
+              <div class="bg-gray-50 p-2 rounded-lg border">Reg: Yes</div>
+            </div>
+
+            <button class="mt-6 w-full bg-red-600 hover:bg-red-700 text-white py-2.5 rounded-lg font-semibold text-sm">
+              Register Now
+            </button>
+
+          </div>
+        </div>
+
+          <!-- CARD -->
+        <div class="min-w-[80%] md:min-w-0 bg-white rounded-2xl shadow-xl border hover:shadow-2xl transition hover:-translate-y-1 overflow-hidden">
+            
+          <!-- label -->
+          <div class="bg-gradient-to-r from-red-600 to-red-800 text-white px-4 py-1 text-xs font-bold">
+            UPCOMING EVENT
+          </div>
+
+          <div class="p-6">
+
+            <!-- date -->
+            <span class="inline-block bg-gray-100 text-gray-700 text-xs font-bold px-3 py-1 rounded-lg border mb-4">
+              12 MARCH 2025 | 10:00 AM
+            </span>
+
+            <!-- title -->
+            <h3 class="text-xl font-bold text-gray-900 leading-snug">Sports Training Camp</h3>
+
+            <!-- category -->
+            <p class="text-xs font-semibold text-blue-600 mt-1">Category: Sports</p>
+            <p class="text-xs font-semibold text-green-600">Type: Physical</p>
+            <p class="text-xs font-semibold text-purple-600 mb-2">Contact: John</p>
+
+            <!-- location -->
+            <div class="text-gray-700 mt-2 text-sm"><strong>Location:</strong> Mumbai</div>
+
+            <!-- description -->
+            <p class="text-gray-600 mt-4 text-sm leading-relaxed">
+              A premium training session to grow physical & mental abilities.
+            </p>
+
+            <!-- extra stats -->
+            <div class="mt-5 grid grid-cols-2 gap-2 text-sm text-gray-800">
+              <div class="bg-gray-50 p-2 rounded-lg border">Capacity: 150</div>
+              <div class="bg-gray-50 p-2 rounded-lg border">Reg: Yes</div>
+            </div>
+
+            <button class="mt-6 w-full bg-red-600 hover:bg-red-700 text-white py-2.5 rounded-lg font-semibold text-sm">
+              Register Now
+            </button>
+
+          </div>
+        </div>
+
+          <!-- CARD -->
+        <div class="min-w-[80%] md:min-w-0 bg-white rounded-2xl shadow-xl border hover:shadow-2xl transition hover:-translate-y-1 overflow-hidden">
+            
+          <!-- label -->
+          <div class="bg-gradient-to-r from-red-600 to-red-800 text-white px-4 py-1 text-xs font-bold">
+            UPCOMING EVENT
+          </div>
+
+          <div class="p-6">
+
+            <!-- date -->
+            <span class="inline-block bg-gray-100 text-gray-700 text-xs font-bold px-3 py-1 rounded-lg border mb-4">
+              12 MARCH 2025 | 10:00 AM
+            </span>
+
+            <!-- title -->
+            <h3 class="text-xl font-bold text-gray-900 leading-snug">Sports Training Camp</h3>
+
+            <!-- category -->
+            <p class="text-xs font-semibold text-blue-600 mt-1">Category: Sports</p>
+            <p class="text-xs font-semibold text-green-600">Type: Physical</p>
+            <p class="text-xs font-semibold text-purple-600 mb-2">Contact: John</p>
+
+            <!-- location -->
+            <div class="text-gray-700 mt-2 text-sm"><strong>Location:</strong> Mumbai</div>
+
+            <!-- description -->
+            <p class="text-gray-600 mt-4 text-sm leading-relaxed">
+              A premium training session to grow physical & mental abilities.
+            </p>
+
+            <!-- extra stats -->
+            <div class="mt-5 grid grid-cols-2 gap-2 text-sm text-gray-800">
+              <div class="bg-gray-50 p-2 rounded-lg border">Capacity: 150</div>
+              <div class="bg-gray-50 p-2 rounded-lg border">Reg: Yes</div>
+            </div>
+
+            <button class="mt-6 w-full bg-red-600 hover:bg-red-700 text-white py-2.5 rounded-lg font-semibold text-sm">
+              Register Now
+            </button>
+
+          </div>
+        </div>
+
+  
+      </div>
+    </div>
+  </div>
+</section>
+<!-- EVENTS CARD END-->
+
+
+<!-- EVENTS HIGLIGHT -->
+ <section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-800">
+        Event Highlights
+      </h2>
+      <p class="mt-3 text-gray-600 max-w-2xl mx-auto">
+        Special moments from our recent activities, competitions and training programs.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- highlight 1 -->
+      <div class="bg-gray-100 rounded-xl p-6 shadow hover:shadow-xl transition">
+        <h3 class="text-xl font-semibold text-red-600 mb-2">
+          🏆 Medal Winners
+        </h3>
+        <p class="text-gray-700 leading-relaxed">
+          Athletes achieved medals and recognition in various sports and national tournaments.
+        </p>
+      </div>
+
+      <!-- highlight 2 -->
+      <div class="bg-gray-100 rounded-xl p-6 shadow hover:shadow-xl transition">
+        <h3 class="text-xl font-semibold text-red-600 mb-2">
+          🎉 Participation Growth
+        </h3>
+        <p class="text-gray-700 leading-relaxed">
+          Over 2,000 athletes, volunteers and coaches joined our latest regional events.
+        </p>
+      </div>
+
+      <!-- highlight 3 -->
+      <div class="bg-gray-100 rounded-xl p-6 shadow hover:shadow-xl transition">
+        <h3 class="text-xl font-semibold text-red-600 mb-2">
+          🤝 Unified Sports Activities
+        </h3>
+        <p class="text-gray-700 leading-relaxed">
+          Inclusive matches and competitions brought together communities to support athletes.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- EVENTS HIGLIGHT ENDS-->
+
+<!-- PAST EVENTS START -->
+<section id="past-events" class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-10">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-800">
+        Past Events
+      </h2>
+      <p class="mt-3 text-gray-600 max-w-2xl mx-auto">
+        Glimpses from our previous sports meets, training camps and inclusive events.
+      </p>
+    </div>
+
+    <!-- YEAR TABS -->
+    <div class="flex flex-wrap justify-center gap-3 mb-10">
+      <button class="tabBtn activeTab px-4 py-2 text-sm font-semibold rounded-full bg-red-600 text-white shadow"
+              data-year="2025">2025</button>
+
+      <button class="tabBtn px-4 py-2 text-sm font-semibold rounded-full bg-gray-100 text-gray-700 hover:bg-gray-200"
+              data-year="2024">2024</button>
+
+      <button class="tabBtn px-4 py-2 text-sm font-semibold rounded-full bg-gray-100 text-gray-700 hover:bg-gray-200"
+              data-year="2023">2023</button>
+    </div>
+
+
+    <!-- *************** YEAR 2025 EVENTS *************** -->
+    <div class="events" data-year="2025">
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <article class="group bg-white rounded-2xl border overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+          <div class="h-44 bg-cover bg-center group-hover:scale-105 transition-transform duration-500"
+               style="background-image:url('https://source.unsplash.com/600x400/?sports');">
+          </div>
+
+          <div class="p-6">
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 text-xs font-semibold rounded-full bg-green-100 text-green-700">Completed</span>
+              <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded">Jan 2025</span>
+            </div>
+
+            <h3 class="text-lg font-bold text-gray-900 leading-tight">Mega Sports Meet – Mumbai</h3>
+
+            <div class="flex items-center gap-2 text-gray-700 mt-2 text-sm">
+              <i class="fa-solid fa-location-dot text-red-600"></i> Mumbai Stadium
+            </div>
+
+            <p class="mt-3 text-gray-600 text-sm leading-relaxed">
+              200+ athletes joined track events, long jump and group sports.
+            </p>
+
+            <div class="mt-4 grid grid-cols-2 gap-2 text-xs text-gray-800">
+              <div class="bg-gray-50 rounded-lg border px-3 py-2">Athletes: 220</div>
+              <div class="bg-gray-50 rounded-lg border px-3 py-2">Volunteers: 60</div>
+            </div>
+
+            <button class="mt-5 w-full text-sm font-semibold bg-red-600 hover:bg-red-700 text-white py-2.5 rounded-lg shadow">
+              View Highlights →
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+
+    <!-- *************** YEAR 2024 EVENTS *************** -->
+    <div class="events hidden" data-year="2024">
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <article class="group bg-white rounded-2xl border overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+          <div class="h-44 bg-cover bg-center group-hover:scale-105 transition-transform duration-500"
+               style="background-image:url('https://source.unsplash.com/600x400/?stadium');">
+          </div>
+
+          <div class="p-6">
+            <div class="flex justify-between mb-4">
+              <span class="px-3 py-1 text-xs font-semibold rounded-full bg-green-100 text-green-700">Completed</span>
+              <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded">Nov 2024</span>
+            </div>
+
+            <h3 class="text-lg font-bold text-gray-900 leading-tight">Unified Marathon – Delhi</h3>
+
+            <div class="flex items-center gap-2 text-gray-700 mt-2 text-sm">
+              <i class="fa-solid fa-location-dot text-red-600"></i> Nehru Park
+            </div>
+
+            <p class="mt-3 text-gray-600 text-sm leading-relaxed">
+              Over 100+ marathon runners participated successfully.
+            </p>
+
+            <div class="mt-4 grid grid-cols-2 gap-2 text-xs text-gray-800">
+              <div class="bg-gray-50 rounded-lg border px-3 py-2">Runners: 100</div>
+              <div class="bg-gray-50 rounded-lg border px-3 py-2">Teams: 12</div>
+            </div>
+
+            <button class="mt-5 w-full text-sm font-semibold bg-red-600 hover:bg-red-700 text-white py-2.5 rounded-lg shadow">
+              View Highlights →
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+
+    <!-- *************** YEAR 2023 EVENTS *************** -->
+    <div class="events hidden" data-year="2023">
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <article class="group bg-white rounded-2xl border overflow-hidden shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+          <div class="h-44 bg-cover bg-center group-hover:scale-105 transition-transform duration-500"
+               style="background-image:url('https://source.unsplash.com/600x400/?games');"></div>
+
+          <div class="p-6">
+            <div class="flex justify-between mb-4">
+              <span class="px-3 py-1 text-xs font-semibold rounded-full bg-green-100 text-green-700">Completed</span>
+              <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded">May 2023</span>
+            </div>
+
+            <h3 class="text-lg font-bold text-gray-900 leading-tight">Young Athletes Day – Pune</h3>
+
+            <div class="flex items-center gap-2 text-gray-700 mt-2 text-sm">
+              <i class="fa-solid fa-location-dot text-red-600"></i> Pune Sports Center
+            </div>
+
+            <p class="mt-3 text-gray-600 text-sm leading-relaxed">
+              Fun learning and sports activities for young athletes.
+            </p>
+
+            <div class="mt-4 grid grid-cols-2 gap-2 text-xs text-gray-800">
+              <div class="bg-gray-50 rounded-lg border px-3 py-2">Kids: 120</div>
+              <div class="bg-gray-50 rounded-lg border px-3 py-2">Parents: 80</div>
+            </div>
+
+            <button class="mt-5 w-full text-sm font-semibold bg-red-600 hover:bg-red-700 text-white py-2.5 rounded-lg shadow">
+              View Highlights →
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- PAST EVENTS END -->
+
+<!-- EVENT HIGHLIGHTS START -->
+<section class="py-16 bg-gray-100">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-10">
+      Event Gallery
+    </h2>
+
+    <p class="text-center text-gray-600 max-w-2xl mx-auto mb-12">
+      Photos from our previous sports meets, competitions and training events.
+    </p>
+
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+      <!-- Image -->
+      <div class="relative group overflow-hidden rounded-xl shadow-lg">
+        <img src="https://source.unsplash.com/600x600/?sports" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white text-sm font-semibold">
+          View Photo
+        </div>
+      </div>
+
+      <!-- Image -->
+      <div class="relative group overflow-hidden rounded-xl shadow-lg">
+        <img src="https://source.unsplash.com/600x600/?stadium" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white text-sm font-semibold">
+          View Photo
+        </div>
+      </div>
+
+      <!-- Image -->
+      <div class="relative group overflow-hidden rounded-xl shadow-lg">
+        <img src="https://source.unsplash.com/600x600/?athlete" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white text-sm font-semibold">
+          View Photo
+        </div>
+      </div>
+
+      <!-- Image -->
+      <div class="relative group overflow-hidden rounded-xl shadow-lg">
+        <img src="https://source.unsplash.com/600x600/?race" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white text-sm font-semibold">
+          View Photo
+        </div>
+      </div>
+
+      <!-- Image -->
+      <div class="relative group overflow-hidden rounded-xl shadow-lg">
+        <img src="https://source.unsplash.com/600x600/?games" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white text-sm font-semibold">
+          View Photo
+        </div>
+      </div>
+
+      <!-- Image -->
+      <div class="relative group overflow-hidden rounded-xl shadow-lg">
+        <img src="https://source.unsplash.com/600x600/?football" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white text-sm font-semibold">
+          View Photo
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<!-- EVENT HIGHLIGHTS END -->
+
+<!-- VOLUNTEER CTA START -->
+<section class="relative py-20 bg-center bg-cover"
+style="background-image:url('https://images.unsplash.com/photo-1520975922284-5c5f8b7c117e?auto=format&fit=crop&w=900&q=60');">
+
+  <!-- overlay -->
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <div class="relative max-w-5xl mx-auto px-6 text-center text-white">
+      
+    <h2 class="text-3xl md:text-4xl font-extrabold leading-tight">
+      Become a Volunteer for our Next Event
+    </h2>
+
+    <p class="text-lg md:text-xl text-gray-200 mt-4 max-w-3xl mx-auto">
+      Join us in supporting athletes, helping in event organization, and making every sports event memorable.
+    </p>
+
+    <a href="volunteer.html"
+       class="inline-block mt-8 px-10 py-3 text-lg font-semibold bg-red-600 hover:bg-red-700 rounded-full shadow-xl">
+      Join as a Volunteer
+    </a>
+
+  </div>
+</section>
+<!-- VOLUNTEER CTA END -->
+
+
+<!-- FOOTER -->
+<footer class="bg-[#272727] text-white py-12 px-6">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
+
+    <!-- LOGO -->
+    <div>
+    <h2 class="text-2xl font-bold tracking-wider">Special Olympics</h2>
+    <p class="mt-3 text-gray-300 text-sm leading-6">
+        Building a world where every individual with intellectual disability
+        has a chance to shine.
+    </p>
+
+    <!-- SOCIAL -->
+    <div class="flex gap-4 mt-5">
+        <a href="#" class="hover:text-blue-400 text-xl"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" class="hover:text-red-400 text-xl"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" class="hover:text-blue-500 text-xl"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#" class="hover:text-pink-500 text-xl"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div>
+    <h3 class="text-xl font-semibold mb-4">Quick Links</h3>
+    <ul class="space-y-2 text-gray-300 text-sm">
+        <li><a href="#" class="hover:text-white">About Us</a></li>
+        <li><a href="#" class="hover:text-white">Programs</a></li>
+        <li><a href="#" class="hover:text-white">Volunteer</a></li>
+        <li><a href="#" class="hover:text-white">Events</a></li>
+    </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div>
+    <h3 class="text-xl font-semibold mb-4">Contact Us</h3>
+    <ul class="space-y-2 text-gray-300 text-sm">
+        <li><i class="fa-solid fa-phone"></i> +91 98 98 03 4466</li>
+        <li><i class="fa-solid fa-envelope"></i> info@specialolympics.org</li>
+        <li><i class="fa-solid fa-location-dot"></i> Mumbai, India</li>
+    </ul>
+    </div>
+
+    <!-- DONATE -->
+    <div>
+    <h3 class="text-xl font-semibold mb-4">Support The Mission</h3>
+    <img src="qr.jpg" class="w-28 h-28 border-2 border-white rounded-md">
+    <button class="mt-4 bg-red-500 hover:bg-red-600 px-6 py-2 rounded-lg w-full font-semibold">
+        Donate Now ❤️
+    </button>
+    </div>
+</div>
+
+<div class="mt-10 pt-6 border-t border-gray-600 text-center text-sm text-gray-400">
+    © 2025 Special Olympics India — All Rights Reserved
+</div>
+</footer>
+<!-- FOOTER END-->
+
+
+</body>
+</html>

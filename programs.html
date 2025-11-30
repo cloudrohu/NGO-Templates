@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ========== Page Title ========== -->
+    <title>Lions Special Olympics Programs</title>
+    <!-- ========== Favicon ========== -->
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <!-- ========== Google Fonts ========== -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- ========== Tailwind CDN ========== -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- ========== Font Awesome 6 ========== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- ========== Custom CSS ========== -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- ========== Global JS File ========== -->
+    <script defer src="assets/js/script.js"></script>
+    <script defer src="assets/js/project.js"></script>
+    <!-- LIGHTBOX JS -->
+    <script src="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/js/lightbox.min.js"></script>
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+     <!-- ========== Flowbite Cdn CSS ========== -->
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@latest/dist/flowbite.min.css" rel="stylesheet" />
+    <!-- ========== Flowbite Cdn JS ========== -->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@latest/dist/flowbite.min.js"></script>
+    <!-- ========== JS SLIDE BUNDLE ========== -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Lightbox -->
+    <link href="https://cdn.jsdelivr.net/npm/lightbox2@2/dist/css/lightbox.min.css" rel="stylesheet" />
+    <!-- Scroll Reveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- Font Awesome CDN -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- Boostrap 5 CSS & JS-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <!-- ========== SEO Basic Tags ========== -->
+    <meta name="description" content="Lions Special Olympics NGO - Empowering athletes with special abilities through sports and events.">
+    <meta name="keywords" content="NGO, Lions Club, Special Olympics, Charity, Sports, Disability Support">
+</head>
+<body>
+    
+
+<!-- HEADER START HERE -->
+<head-desk-mob>
+    <div id="overlay"></div>
+
+    <header id="navbar" class="fixed top-0 w-full bg-white/80 backdrop-blur-lg shadow-md border-b border-red-500/30 z-50">
+
+        <div class="max-w-7xl mx-auto px-5 py-3 flex items-center justify-between">
+
+            <!-- LOGO (Bigger) -->
+            <div class="flex items-center gap-3">
+                <img src="assets/images/logo/1.jpg"
+                    class="w-16 h-16 rounded-full border-2 border-red-600 shadow-sm">
+                <h1 class="hidden md:block text-2xl font-bold text-red-700 tracking-wide">
+                    Lions Special Olympics
+                </h1>
+            </div>
+
+        <!-- Desktop Menu -->
+    <nav class="hidden md:flex items-center gap-10 font-medium">
+
+        <a class="nav-desktop" href="index.html">Home</a>
+        <a class="nav-desktop" href="about.html">About</a>
+        <a class="nav-desktop" href="programs.html">Programs</a>
+        <a class="nav-desktop" href="events.html">Events</a>
+        <a class="nav-desktop" href="volunteer.html">Volunteer</a>
+        <a class="nav-desktop" href="gallery.html">Gallery</a>
+        <a class="nav-desktop" href="contact.html">Contact</a>
+
+        <a href="donate.html"
+        class="donate-btn">
+            Donate
+        </a>
+    </nav>
+
+
+            <!-- Mobile Button -->
+            <button id="menuBtn" class="md:hidden text-3xl text-red-600">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- RIGHT-SLIDE MOBILE MENU -->
+        <div id="mobileMenu"
+            class="fixed top-0 right-0 bg-white text-white !bg-opacity-100 w-80 h-full shadow-xl border-l border-gray-300 z-50 p-6">
+
+            <!-- LOGO + Close Button -->
+            <div class="flex justify-between items-center mb-6 pb-4 border-b border-gray-300">
+                <div class="flex items-center gap-3">
+                    <img src="assets/images/logo/1.jpg"
+                        class="w-12 h-12 rounded-full border-2 border-red-600 shadow">
+                    <h1 class="text-xl font-bold text-red-700">Lions Special Olympics</h1>
+                </div>
+
+                <button id="closeBtn" class="text-3xl text-red-600 hover:rotate-90 transition">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- MENU TITLE -->
+            <h2 class="text-2xl font-bold text-red-700 mb-4">Menu</h2>
+
+            <!-- MENU LINKS (with icons + bottom line) -->
+            <div class="flex flex-col mt-2">
+
+                <a href="index.html"
+                class="flex items-center gap-3 text-lg font-medium text-white py-3 border-b border-gray-300 hover:text-red-600">
+                    <i class="fa-solid fa-house text-red-600"></i> Home
+                </a>
+
+                <a href="about.html"
+                class="flex items-center gap-3 text-lg font-medium text-white0 py-3 border-b border-gray-300 hover:text-red-600">
+                    <i class="fa-solid fa-circle-info text-red-600"></i> About
+                </a>
+
+                <a href="programs.html"
+                class="flex items-center gap-3 text-lg font-medium text-white py-3 border-b border-gray-300 hover:text-red-600">
+                    <i class="fa-solid fa-heart text-red-600"></i> Programs
+                </a>
+
+                <a href="events.html"
+                class="flex items-center gap-3 text-lg font-medium text-white py-3 border-b border-gray-300 hover:text-red-600">
+                    <i class="fa-solid fa-calendar-days text-red-600"></i> Events
+                </a>
+
+                <a href="volunteer.html"
+                class="flex items-center gap-3 text-lg font-medium text-white py-3 border-b border-gray-300 hover:text-red-600">
+                    <i class="fa-solid fa-people-group text-red-600"></i> Volunteer
+                </a>
+
+                <a href="gallery.html"
+                class="flex items-center gap-3 text-lg font-medium text-white py-3 border-b border-gray-300 hover:text-red-600">
+                    <i class="fa-solid fa-image text-red-600"></i> Gallery
+                </a>
+
+                <a href="contact.html"
+                class="flex items-center gap-3 text-lg font-medium text-whiteay-800 py-3 border-b border-gray-300 hover:text-red-600">
+                    <i class="fa-solid fa-phone text-red-600"></i> Contact
+                </a>
+
+                <!-- DONATE BUTTON -->
+                <a href="donate.html"
+                    class="mt-6 text-center bg-red-600 text-white text-lg font-semibold px-5 py-3 rounded-full shadow hover:bg-red-700">
+                    Donate
+                </a>
+
+            </div>
+
+        </div>
+
+
+
+    </header>
+</head-desk-mob>
+<!-- HEADER END HERE -->
+
+
+
+<!-- HERO START HERE -->
+ <section class="relative bg-cover bg-center bg-no-repeat" style="background-image:url('assets/images/Slider/1.JPG');">
+  <div class="bg-black/40 w-full h-full absolute top-0 left-0"></div>
+  
+  <div class="relative max-w-7xl mx-auto px-6 py-32 text-white">
+    <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">
+      Empowering Athletes With Disabilities
+    </h1>
+    <p class="mt-4 text-lg md:text-xl max-w-2xl">
+      Special Olympics Programs to build skills, confidence, and a brighter future through sports & inclusion.
+    </p>
+
+    <div class="mt-8 space-x-4">
+      <a href="#" class="px-6 py-3 bg-red-600 hover:bg-red-700 rounded-lg text-lg font-semibold">
+        View Programs
+      </a>
+      <a href="#" class="px-6 py-3 border-2 border-white rounded-lg text-lg font-semibold hover:bg-white hover:text-black transition">
+        Become a Volunteer
+      </a>
+    </div>
+  </div>
+</section>
+<!-- HERO END HERE -->
+
+
+<!-- ABOUT THE PROGRAMS -->
+ <section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+    
+    <div class="text-center mb-10">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-800">
+        About Our Programs
+      </h2>
+      <p class="mt-3 text-gray-600 max-w-3xl mx-auto text-lg">
+        Our programs help people with intellectual disabilities build 
+        skills, confidence, leadership and opportunities through sports,
+        training and community support.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h3 class="text-2xl font-semibold text-gray-800 mb-3">
+          What Makes Our Programs Special?
+        </h3>
+        <p class="text-gray-600 leading-relaxed">
+          From unified sports and athlete leadership to health & wellness,
+          our programs provide a platform for athletes to grow and 
+          participate in training and competitive events around the world.
+        </p>
+        <ul class="mt-5 space-y-2 text-gray-700">
+          <li>✔ Skill Development</li>
+          <li>✔ Sports Coaching & Training Sessions</li>
+          <li>✔ Medical & Health Programs</li>
+          <li>✔ Global Competitions & Events</li>
+        </ul>
+      </div>
+
+      <div class="rounded-xl overflow-hidden shadow-lg">
+        <img src="https://images.unsplash.com/photo-1600483279411-e3a2b2f4b4d9?auto=format&fit=crop&w=1000&q=60" 
+             alt="Special Olympics Program"
+             class="w-full h-full object-cover">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT THE PROGRAMS END -->
+
+
+
+<!-- MAJOR SECTION START HERE -->
+ <section class="py-16 bg-gray-100">
+  <div class="max-w-7xl mx-auto px-6">
+    
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-800">
+        Our Major Programs
+      </h2>
+      <p class="mt-3 text-gray-600 text-lg max-w-2xl mx-auto">
+        From sports training to health and leadership, we run programs
+        that help athletes build confidence and transform their lives.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- Card 1 -->
+      <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition">
+        <div class="text-4xl mb-4">🏅</div>
+        <h3 class="text-xl font-semibold mb-2 text-gray-800">
+          Unified Sports
+        </h3>
+        <p class="text-gray-600">
+          Inclusive sports events where athletes with and without
+          disabilities play together.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition">
+        <div class="text-4xl mb-4">🤝</div>
+        <h3 class="text-xl font-semibold mb-2 text-gray-800">
+          Athlete Leadership
+        </h3>
+        <p class="text-gray-600">
+          Programs that help athletes become leaders, speakers,
+          and coaches.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition">
+        <div class="text-4xl mb-4">🧠</div>
+        <h3 class="text-xl font-semibold mb-2 text-gray-800">
+          Young Athletes Program
+        </h3>
+        <p class="text-gray-600">
+          Early childhood sports, learning, and motor skill development.
+        </p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition">
+        <div class="text-4xl mb-4">⚕️</div>
+        <h3 class="text-xl font-semibold mb-2 text-gray-800">
+          Healthy Athletes
+        </h3>
+        <p class="text-gray-600">
+          Free health screenings, fitness programs and medical support.
+        </p>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition">
+        <div class="text-4xl mb-4">🏋️</div>
+        <h3 class="text-xl font-semibold mb-2 text-gray-800">
+          Sports Training Camps
+        </h3>
+        <p class="text-gray-600">
+          Regular coaching sessions and tournaments across the country.
+        </p>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition">
+        <div class="text-4xl mb-4">🌍</div>
+        <h3 class="text-xl font-semibold mb-2 text-gray-800">
+          Global Games & Events
+        </h3>
+        <p class="text-gray-600">
+          Opportunities to participate in national & international events.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- MAJOR SECTION END HERE -->
+
+
+<!-- IMPACT STAT START HERE -->
+ <section class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-800">
+        Our Impact in Numbers
+      </h2>
+      <p class="mt-3 text-gray-600 text-lg max-w-2xl mx-auto">
+        Together, we are creating more inclusive, confident and inspired communities.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+      
+      <!-- Item -->
+      <div class="bg-gray-100 rounded-xl p-6 shadow-md">
+        <h3 class="text-4xl font-bold text-red-600">30,000+</h3>
+        <p class="mt-2 text-gray-700 font-medium">Athletes Trained</p>
+      </div>
+
+      <!-- Item -->
+      <div class="bg-gray-100 rounded-xl p-6 shadow-md">
+        <h3 class="text-4xl font-bold text-red-600">2,000+</h3>
+        <p class="mt-2 text-gray-700 font-medium">Coaches & Mentors</p>
+      </div>
+
+      <!-- Item -->
+      <div class="bg-gray-100 rounded-xl p-6 shadow-md">
+        <h3 class="text-4xl font-bold text-red-600">150+</h3>
+        <p class="mt-2 text-gray-700 font-medium">Competitions per Year</p>
+      </div>
+
+      <!-- Item -->
+      <div class="bg-gray-100 rounded-xl p-6 shadow-md">
+        <h3 class="text-4xl font-bold text-red-600">25+</h3>
+        <p class="mt-2 text-gray-700 font-medium">Cities Covered</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT STAT END HERE -->
+
+
+<!-- VALUNTER CALL TO ACTION START HERE-->
+ <section class="py-20 bg-red-600 text-white">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+
+    <h2 class="text-3xl md:text-4xl font-bold">
+      Become a Volunteer Today
+    </h2>
+
+    <p class="mt-4 text-lg max-w-2xl mx-auto">
+      Join our mission and help us create more inclusive communities through
+      training, support and sports. Your time and effort can change lives.
+    </p>
+
+    <div class="mt-8">
+      <a href="#" 
+        class="inline-block bg-white text-red-600 px-8 py-3 rounded-lg font-semibold
+               text-lg shadow-xl hover:bg-gray-100 transition">
+        Join as a Volunteer
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- VALUNTER CALL TO ACTION END HERE--->
+
+
+
+  <!-- FOOTER -->
+  <footer class="bg-[#272727] text-white py-12 px-6">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
+
+      <!-- LOGO -->
+      <div>
+        <h2 class="text-2xl font-bold tracking-wider">Special Olympics</h2>
+        <p class="mt-3 text-gray-300 text-sm leading-6">
+          Building a world where every individual with intellectual disability
+          has a chance to shine.
+        </p>
+
+        <!-- SOCIAL -->
+        <div class="flex gap-4 mt-5">
+          <a href="#" class="hover:text-blue-400 text-xl"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" class="hover:text-red-400 text-xl"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" class="hover:text-blue-500 text-xl"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#" class="hover:text-pink-500 text-xl"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div>
+        <h3 class="text-xl font-semibold mb-4">Quick Links</h3>
+        <ul class="space-y-2 text-gray-300 text-sm">
+          <li><a href="#" class="hover:text-white">About Us</a></li>
+          <li><a href="#" class="hover:text-white">Programs</a></li>
+          <li><a href="#" class="hover:text-white">Volunteer</a></li>
+          <li><a href="#" class="hover:text-white">Events</a></li>
+        </ul>
+      </div>
+
+      <!-- CONTACT -->
+      <div>
+        <h3 class="text-xl font-semibold mb-4">Contact Us</h3>
+        <ul class="space-y-2 text-gray-300 text-sm">
+          <li><i class="fa-solid fa-phone"></i> +91 98 98 03 4466</li>
+          <li><i class="fa-solid fa-envelope"></i> info@specialolympics.org</li>
+          <li><i class="fa-solid fa-location-dot"></i> Mumbai, India</li>
+        </ul>
+      </div>
+
+      <!-- DONATE -->
+      <div>
+        <h3 class="text-xl font-semibold mb-4">Support The Mission</h3>
+        <img src="qr.jpg" class="w-28 h-28 border-2 border-white rounded-md">
+        <button class="mt-4 bg-red-500 hover:bg-red-600 px-6 py-2 rounded-lg w-full font-semibold">
+          Donate Now ❤️
+        </button>
+      </div>
+    </div>
+
+    <div class="mt-10 pt-6 border-t border-gray-600 text-center text-sm text-gray-400">
+      © 2025 Special Olympics India — All Rights Reserved
+    </div>
+  </footer>
+  <!-- FOOTER END-->
+
+
+</body>
+</html>

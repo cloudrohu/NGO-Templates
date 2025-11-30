@@ -416,3 +416,64 @@
     --tw-text-opacity: 1;
     color: rgb(79 70 229 / var(--tw-text-opacity));
 }
+@keyframes slide {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.animate-slide {
+  animation: slide 18s linear infinite;
+}
+
+/* Hover name style */
+.partner-name {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  opacity: 0;
+  transition: 0.3s;
+}
+.group:hover .partner-name {
+  opacity: 1;
+}
+@keyframes slide {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.animate-slide {
+  animation: slide 18s linear infinite;
+}
+
+.partner-name {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  opacity: 0;
+  transition: 0.3s;
+}
+.group:hover .partner-name {
+  opacity: 1;
+}
+@media (max-width: 1024px) {
+  #eventAuto {
+    display: flex !important;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+  }
+  #eventAuto > div {
+    scroll-snap-align: center;
+  }
+}
+.activeTab {
+  background-color: #dc2626 !important;
+  color: #fff !important;
+}
